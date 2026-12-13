@@ -15,6 +15,7 @@ Welcome to my data analytics portfolio. I build interactive Power BI dashboards 
 | 🚴 Adventure Works Sales Dashboard | Sales, customers, products, profit, orders, and returns. | [Open project](https://github.com/engmenna180-oss/adventure-works-power-bi-dashboard) |
 | 🚘 BMW Car Sales Dashboard | BMW sales, price, mileage, fuel type, transmission, color, region, and classification. | [Open project](https://github.com/engmenna180-oss/bmw-car-sales-dashboard) |
 | 🏬 HTM Store Sales Dashboard | Sales, product performance, customer patterns, and interactive report views. | [Open project](https://github.com/engmenna180-oss/htm-store-sales-dashboard) |
+| 🌍 Global Development & Economic Performance | Population, GDP, trade, health, and demographic indicators across countries. | [Open project](https://github.com/engmenna180-oss/global-development-economic-dashboard) |
 
 > Every project stays in its own repository. Open any project above to see its dashboard images, files, and README.
 
