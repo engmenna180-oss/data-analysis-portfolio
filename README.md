@@ -6,6 +6,7 @@ Welcome to my data analytics portfolio. I build interactive Power BI dashboards 
 
 | Project | What it explores | Repository |
 |---|---|---|
+| 👥 Tableau HR Analytics Dashboard | Employee attrition, workforce demographics, job satisfaction, and HR metrics. | [Open project](https://github.com/engmenna180-oss/tableau-hr-analytics-dashboard) |
 | 📈 Sales Performance Dashboard | Sales units and value by territory, region, month, product line, and sales type. | [Open project](https://github.com/engmenna180-oss/sales-performance-dashboard) |
 | 👥 HR Workforce Dashboard | Workforce composition, retention, salaries, and hiring trends. | [Open project](https://github.com/engmenna180-oss/hr-workforce-dashboard) |
 | 📉 HR Analytics & Attrition | HR metrics, employee satisfaction, and attrition patterns. | [Open project](https://github.com/engmenna180-oss/hr-analytics-attrition) |
