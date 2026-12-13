@@ -1,11 +1,12 @@
 # 📊 Data Analysis Portfolio
 
-Welcome to my data analytics portfolio. I build interactive Power BI dashboards to turn business data into clear insights. Each project has its own repository with its report, available data or supporting files, dashboard previews, and a short project overview.
+Welcome to my data analytics portfolio. I build interactive Tableau and Power BI dashboards to turn business data into clear insights. Each project has its own repository with its report, available data or supporting files, dashboard previews, and a short project overview.
 
 ## Explore my projects
 
 | Project | What it explores | Repository |
 |---|---|---|
+| 📊 Tableau Data Visualization Workbook | Retail sales and profit, author experience and grants, and word frequencies across several Tableau views. | [Open project](https://github.com/engmenna180-oss/tableau-data-visualizations) |
 | 👥 Tableau HR Analytics Dashboard | Employee attrition, workforce demographics, job satisfaction, and HR metrics. | [Open project](https://github.com/engmenna180-oss/tableau-hr-analytics-dashboard) |
 | 📈 Sales Performance Dashboard | Sales units and value by territory, region, month, product line, and sales type. | [Open project](https://github.com/engmenna180-oss/sales-performance-dashboard) |
 | 👥 HR Workforce Dashboard | Workforce composition, retention, salaries, and hiring trends. | [Open project](https://github.com/engmenna180-oss/hr-workforce-dashboard) |
