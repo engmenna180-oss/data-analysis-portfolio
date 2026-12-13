@@ -6,6 +6,7 @@ Welcome to my data analytics portfolio. I build interactive Power BI dashboards 
 
 | Project | What it explores | Repository |
 |---|---|---|
+| 📈 Sales Performance Dashboard | Sales units and value by territory, region, month, product line, and sales type. | [Open project](https://github.com/engmenna180-oss/sales-performance-dashboard) |
 | 👥 HR Workforce Dashboard | Workforce composition, retention, salaries, and hiring trends. | [Open project](https://github.com/engmenna180-oss/hr-workforce-dashboard) |
 | 📉 HR Analytics & Attrition | HR metrics, employee satisfaction, and attrition patterns. | [Open project](https://github.com/engmenna180-oss/hr-analytics-attrition) |
 | 🔄 Customer Churn Analysis | Customer churn by year and month, customer status, and last-purchase timing. | [Open project](https://github.com/engmenna180-oss/customer-churn-analysis-dashboard) |
@@ -17,8 +18,6 @@ Welcome to my data analytics portfolio. I build interactive Power BI dashboards 
 | 🏬 HTM Store Sales Dashboard | Sales, product performance, customer patterns, and interactive report views. | [Open project](https://github.com/engmenna180-oss/htm-store-sales-dashboard) |
 | 🌍 Global Development & Economic Performance | Population, GDP, trade, health, and demographic indicators across countries. | [Open project](https://github.com/engmenna180-oss/global-development-economic-dashboard) |
 
-> Every project stays in its own repository. Open any project above to see its dashboard images, files, and README.
-
----
+Every project stays in its own repository. Open any project above to see its dashboard images, files, and README.
 
 [← Back to my GitHub profile](https://github.com/engmenna180-oss)
