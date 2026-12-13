@@ -6,6 +6,7 @@ Welcome to my data analytics portfolio. I build interactive Tableau and Power BI
 
 | Project | What it explores | Repository |
 |---|---|---|
+| 🌍 Global Country Indicators Dashboard | Population, economic performance, health, and demographic indicators across 233 countries and territories. | [Open project](https://github.com/engmenna180-oss/global-country-indicators-tableau) |
 | 📊 Tableau Data Visualization Workbook | Retail sales and profit, author experience and grants, and word frequencies across several Tableau views. | [Open project](https://github.com/engmenna180-oss/tableau-data-visualizations) |
 | 👥 Tableau HR Analytics Dashboard | Employee attrition, workforce demographics, job satisfaction, and HR metrics. | [Open project](https://github.com/engmenna180-oss/tableau-hr-analytics-dashboard) |
 | 📈 Sales Performance Dashboard | Sales units and value by territory, region, month, product line, and sales type. | [Open project](https://github.com/engmenna180-oss/sales-performance-dashboard) |
